@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Trust Passport for GenLayer</title>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<main>
+<section class="hero">
+<p class="eyebrow">Built by gracetyn</p>
+<h1>Agent Trust Passport</h1>
+<p>AI agents claim they finished work. This passport asks GenLayer validators to read public evidence and stamp the claim as Trusted, Partial, or Unverified.</p>
+<div class="badges"><span>Studio Next</span><span>Live contract read</span><span>No private key needed</span></div>
+</section>
+<section class="grid">
+<article class="card">
+<h2>Live passport</h2>
+<p id="liveStatus">Reading the contract...</p>
+<pre id="liveData">Waiting for Studio Next.</pre>
+</article>
+<article class="card">
+<h2>Prepare a stamp</h2>
+<label>Agent name<input id="agent" maxlength="80" placeholder="Grace"></label>
+<label>Task claim<textarea id="task" maxlength="500" placeholder="Built and deployed a public GenLayer app"></textarea></label>
+<label>Evidence URL<input id="evidence" placeholder="https://..."></label>
+<button id="prepare">Prepare Studio payload</button>
+<pre id="payload">Your payload will appear here.</pre>
+</article>
+</section>
+<section class="card">
+<h2>How it works</h2>
+<ol>
+<li>An agent claims one completed task.</li>
+<li>Validators fetch one public HTTPS evidence page.</li>
+<li>An LLM judges delivery from visible evidence only.</li>
+<li>Consensus stores one public passport stamp.</li>
+</ol>
+<p>Testnet only. The contract holds no funds and has no admin role.</p>
+</section>
+</main>
+<script type="module" src="assets/live.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
